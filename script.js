@@ -1,3 +1,15 @@
+(function() {
+    if (window.location.protocol.startsWith('http')) {
+        const path = window.location.pathname;
+        if (path.endsWith('/index.html')) {
+            const clean = path.slice(0, -10) || '/';
+            window.history.replaceState(null, '', clean + window.location.search + window.location.hash);
+        } else if (path.endsWith('.html')) {
+            const clean = path.slice(0, -5);
+            window.history.replaceState(null, '', clean + window.location.search + window.location.hash);
+        }
+    }
+})();
 // Tekkali Digital & Web Solutions Hub - Main Script
 
 document.addEventListener('DOMContentLoaded', () => {
