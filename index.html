@@ -18,6 +18,7 @@
             --border-color: rgba(255, 255, 255, 0.08);
             --tcs-blue: #3b82f6;
             --tcs-success: #10b981;
+            --tcs-warning: #f59e0b;
             --card-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
@@ -30,6 +31,7 @@
             --border-color: rgba(0, 0, 0, 0.08);
             --tcs-blue: #2563eb;
             --tcs-success: #059669;
+            --tcs-warning: #d97706;
             --card-shadow: 0 10px 25px rgba(0,0,0,0.08);
         }
 
@@ -82,14 +84,14 @@
         .nav-links {
             display: flex;
             list-style: none;
-            gap: 1.2rem;
+            gap: 1.1rem;
             align-items: center;
         }
 
         .nav-links a {
             text-decoration: none;
             color: var(--text-gray);
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             font-weight: 500;
             transition: color 0.2s;
             cursor: pointer;
@@ -447,6 +449,52 @@
             display: block;
         }
 
+        /* Terms & Conditions Styling */
+        .terms-box {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem;
+        }
+
+        .terms-highlight {
+            background: rgba(245, 158, 11, 0.12);
+            border-left: 4px solid var(--tcs-warning);
+            padding: 1.2rem;
+            border-radius: 6px;
+            margin-bottom: 2rem;
+        }
+
+        .terms-highlight h4 {
+            color: var(--tcs-warning);
+            font-size: 1rem;
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .terms-section {
+            margin-bottom: 1.8rem;
+        }
+
+        .terms-section h3 {
+            color: var(--text-dark);
+            font-size: 1.15rem;
+            margin-bottom: 0.6rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.4rem;
+        }
+
+        .terms-section p, .terms-section li {
+            color: var(--text-gray);
+            font-size: 0.92rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .terms-section ul {
+            padding-left: 1.2rem;
+        }
+
         .inquiry-wrapper {
             background: var(--bg-card);
             backdrop-filter: blur(12px);
@@ -635,9 +683,12 @@
             font-size: 0.8rem;
         }
 
-        @media(max-width: 768px) {
+        @media(max-width: 992px) {
             .nav-links { display: none; }
             .menu-toggle { display: flex; }
+        }
+
+        @media(max-width: 768px) {
             .hero { padding: 4rem 1rem; text-align: center; }
             .hero h1 { font-size: 1.85rem; }
             .form-grid { grid-template-columns: 1fr; }
@@ -655,9 +706,11 @@
             <ul class="nav-links">
                 <li><a onclick="switchView('home')">Home</a></li>
                 <li><a onclick="switchView('services')">Services</a></li>
+                <li><a onclick="scrollToPortfolio()">Our Work</a></li>
                 <li><a onclick="switchView('pricing')">Pricing</a></li>
                 <li><a onclick="switchView('estimator')">Cost Estimator</a></li>
                 <li><a onclick="switchView('faq')">FAQ</a></li>
+                <li><a onclick="switchView('terms')">Terms</a></li>
                 <li><a onclick="switchView('about')">About</a></li>
                 <li><a onclick="switchView('careers')">Careers</a></li>
                 <li><a onclick="switchView('contact')">Contact</a></li>
@@ -673,9 +726,11 @@
         <div class="mobile-menu" id="mobileMenu">
             <a onclick="switchView('home')" class="mob-link">Home</a>
             <a onclick="switchView('services')" class="mob-link">Our Services</a>
+            <a onclick="scrollToPortfolio()" class="mob-link">Our Work (Live Portfolio)</a>
             <a onclick="switchView('pricing')" class="mob-link">Pricing Packages</a>
             <a onclick="switchView('estimator')" class="mob-link">Cost Estimator</a>
             <a onclick="switchView('faq')" class="mob-link">FAQ Guide</a>
+            <a onclick="switchView('terms')" class="mob-link">Terms & Refund Policy</a>
             <a onclick="switchView('about')" class="mob-link">About Founder</a>
             <a onclick="switchView('careers')" class="mob-link">Careers Status</a>
             <a onclick="switchView('contact')" class="mob-link">Contact Us</a>
@@ -697,6 +752,7 @@
         </div>
     </div>
 
+    <!-- HOME VIEW -->
     <div id="view-home" class="page-view active-view">
         <section class="hero">
             <div class="hero-content">
@@ -737,9 +793,37 @@
                     </div>
                 </div>
             </div>
+
+            <!-- OUR RECENT WORK / PORTFOLIO SECTION -->
+            <div id="our-work-section" style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border-color);">
+                <h2 class="section-title">Our Recent Work</h2>
+                <p class="section-subtitle">Explore live websites and digital platforms designed & engineered by Tekkali Digital Web Solutions Hub.</p>
+
+                <div class="services-grid" style="max-width: 850px; margin: 0 auto;">
+                    <div class="service-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <div style="position: relative;">
+                                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Sri Tirumala Digital Photo Studio" class="service-img" style="height: 220px;">
+                                <span style="position: absolute; top: 12px; right: 12px; background: var(--tcs-success); color: white; font-size: 0.72rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; text-transform: uppercase; box-shadow: 0 2px 10px rgba(0,0,0,0.3);">Live Project</span>
+                            </div>
+                            <div class="service-body">
+                                <span style="color: var(--tcs-blue); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Photography & Event Portfolio</span>
+                                <h3 style="margin-top: 0.3rem; font-size: 1.25rem;">Sri Tirumala Digital Photo Studio</h3>
+                                <p style="margin-top: 0.5rem;">A custom-designed, mobile-responsive gallery and event portfolio website built for Tekkali's premier photography studio, featuring zoomable wedding & function albums, YouTube video integration, and direct WhatsApp booking.</p>
+                            </div>
+                        </div>
+                        <div style="padding: 0 1.2rem 1.2rem 1.2rem;">
+                            <a href="https://sritirumuladigitalphotostudio.in/" target="_blank" rel="noopener noreferrer" class="nav-btn" style="display: block; text-align: center; text-decoration: none; padding: 0.8rem;">
+                                Visit Live Website &nearr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
+    <!-- COST ESTIMATOR VIEW -->
     <div id="view-estimator" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -798,6 +882,7 @@
         </div>
     </div>
 
+    <!-- SERVICES VIEW -->
     <div id="view-services" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -832,6 +917,7 @@
         </div>
     </div>
 
+    <!-- PRICING VIEW -->
     <div id="view-pricing" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -884,9 +970,13 @@
                     <button class="btn-buy" onclick="openCheckoutModal('Enterprise Custom Solution', 35000)">Proceed via Razorpay (₹35,000)</button>
                 </div>
             </div>
+            <p style="text-align: center; color: var(--text-gray); font-size: 0.85rem; margin-top: 1rem;">
+                * Note: Advance payment is refundable only within 24 hours of project confirmation. <a onclick="switchView('terms')" style="color: var(--tcs-blue); cursor: pointer; text-decoration: underline;">Read Terms & Conditions</a>
+            </p>
         </div>
     </div>
 
+    <!-- FAQ VIEW -->
     <div id="view-faq" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -899,6 +989,10 @@
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFaq(this)">How long does it take to build a website? <span>+</span></div>
                     <div class="faq-answer">Standard business websites and landing pages are delivered within 7 to 10 business days. Complex custom applications or e-commerce stores take around 15 to 30 days.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">What is your advance payment and cancellation/refund policy? <span>+</span></div>
+                    <div class="faq-answer">If you wish to cancel after confirming/approving a project and paying the advance, a <strong>100% refund of the advance amount is provided only within 24 hours</strong> of project approval. After 24 hours, resource allocation, domain booking, and design work commence, making the advance non-refundable.</div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question" onclick="toggleFaq(this)">Are payments secure? <span>+</span></div>
@@ -916,6 +1010,67 @@
         </div>
     </div>
 
+    <!-- TERMS & CONDITIONS VIEW -->
+    <div id="view-terms" class="page-view">
+        <div class="container">
+            <div class="back-home-bar">
+                <button class="btn-back" onclick="switchView('home')">&larr; Back to Home</button>
+            </div>
+            <h2 class="section-title">Terms & Conditions</h2>
+            <p class="section-subtitle">Please review our official project guidelines, payment terms, and refund policy.</p>
+
+            <div class="glass-card terms-box">
+                <div class="terms-highlight">
+                    <h4>⏱️ Strict 24-Hour Advance Refund Policy</h4>
+                    <p style="color: var(--text-dark); font-size: 0.92rem; margin: 0;">
+                        Once a project is confirmed/approved by the client and the advance amount is paid, <strong>the advance amount is refundable ONLY within 24 hours</strong> of project confirmation. After 24 hours have passed, project planning, UI/UX setup, and technical allocation begin immediately; therefore, <strong>no refund will be issued under any circumstances after 24 hours</strong>.
+                    </p>
+                </div>
+
+                <div class="terms-section">
+                    <h3>1. Project Initiation & Approval</h3>
+                    <ul>
+                        <li>Work officially begins once the client confirms the project scope ("Project OK") and completes the initial advance payment.</li>
+                        <li>Clients must provide required business details, logos, photos, and text content promptly to ensure timely delivery.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h3>2. Payment Schedule</h3>
+                    <ul>
+                        <li><strong>Advance Payment:</strong> Required upon project confirmation to initiate development and reserve server/domain resources.</li>
+                        <li><strong>Final Balance:</strong> Must be cleared upon project completion and demo review prior to final live domain handover and admin credential transfer.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h3>3. Cancellation & Refund Window</h3>
+                    <ul>
+                        <li><strong>Within 24 Hours of Project Confirmation:</strong> Eligible for a 100% refund of the advance amount (excluding any third-party domain registration fees already purchased on the client's behalf).</li>
+                        <li><strong>After 24 Hours of Project Confirmation:</strong> Strictly non-refundable, as developer hours and infrastructure setup are already committed.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h3>4. Revisions & Scope Changes</h3>
+                    <ul>
+                        <li>Standard packages include up to 2 rounds of minor design and content revisions during development.</li>
+                        <li>Any major feature additions or structural changes requested outside the initially agreed proposal will incur additional charges.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section" style="margin-bottom: 0;">
+                    <h3>5. Hosting, Domain & Renewals</h3>
+                    <ul>
+                        <li>First-year hosting and SSL support are included as specified in your chosen package.</li>
+                        <li>Annual renewal charges for domain names and hosting servers apply from the second year onwards at standard provider rates.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT VIEW -->
     <div id="view-about" class="page-view">
        <div class="container" style="max-width: 900px;">
             <div class="back-home-bar">
@@ -939,6 +1094,7 @@
         </div>
     </div>
 
+    <!-- CONTACT VIEW -->
     <div id="view-contact" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -999,6 +1155,7 @@
         </div>
     </div>
 
+    <!-- PORTAL VIEW -->
     <div id="view-portal" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -1055,6 +1212,7 @@
         </div>
     </div>
 
+    <!-- CAREERS VIEW -->
     <div id="view-careers" class="page-view">
         <div class="container">
             <div class="back-home-bar">
@@ -1069,20 +1227,26 @@
         </div>
     </div>
 
+    <!-- FLOATING WHATSAPP -->
     <div class="floating-dock">
         <a href="https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20would%20like%20to%20inquire%20about%20your%20services." class="dock-btn" target="_blank" title="Chat on WhatsApp">
             💬
         </a>
     </div>
 
+    <!-- RAZORPAY CHECKOUT MODAL -->
     <div id="checkoutModal" class="modal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeModal('checkoutModal')">&times;</span>
             <h2 id="modalPackageTitle">Secure Locked Payment</h2>
             
-            <div style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); padding: 10px; border-radius: 6px; font-size: 0.85rem; color: var(--tcs-blue); margin-bottom: 1rem; text-align: center;">
+            <div style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); padding: 10px; border-radius: 6px; font-size: 0.85rem; color: var(--tcs-blue); margin-bottom: 0.8rem; text-align: center;">
                 Razorpay Secure Portal Link: <a href="https://razorpay.me/@tekkalidigitalandwebsolutions" target="_blank" style="color: inherit; text-decoration: underline;">Open Razorpay Link</a><br>
                 <em>Amount is permanently locked by system.</em>
+            </div>
+
+            <div style="background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.4); padding: 8px 10px; border-radius: 6px; font-size: 0.8rem; color: var(--tcs-warning); margin-bottom: 1rem; text-align: center;">
+                <strong>Refund Policy:</strong> Advance amount is refundable <strong>only within 24 hours</strong> of project confirmation. Non-refundable after 24 hours.
             </div>
 
             <form id="phonePePayForm">
@@ -1106,11 +1270,12 @@
                     <label for="payAmount">Locked Final Amount (₹) - [Non-Editable]</label>
                     <input type="number" id="payAmount" readonly>
                 </div>
-                <button type="submit" class="btn-submit" style="background: #2b80ff; margin-top: 10px;">PROCEED VIA RAZORPAY</button>
+                <button type="submit" class="btn-submit" style="background: #2b80ff; margin-top: 10px;">AGREE & PROCEED VIA RAZORPAY</button>
             </form>
         </div>
     </div>
 
+    <!-- FOOTER -->
     <footer>
         <div class="footer-container">
             <div class="footer-col">
@@ -1121,8 +1286,10 @@
                 <h3>Quick Navigation</h3>
                 <ul class="footer-links">
                     <li><a onclick="switchView('services')">Our Services</a></li>
+                    <li><a onclick="scrollToPortfolio()">Our Work (Live Sites)</a></li>
                     <li><a onclick="switchView('estimator')">Cost Estimator</a></li>
                     <li><a onclick="switchView('pricing')">Pricing Packages</a></li>
+                    <li><a onclick="switchView('terms')">Terms & Refund Policy</a></li>
                     <li><a onclick="switchView('contact')">Contact Us</a></li>
                 </ul>
             </div>
@@ -1136,7 +1303,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            &copy; 2026 Tekkali Digital Web Solutions Hub. All Rights Reserved.
+            &copy; 2026 Tekkali Digital Web Solutions Hub. All Rights Reserved. | <a onclick="switchView('terms')" style="color: var(--tcs-blue); cursor: pointer; text-decoration: underline;">Terms & Conditions (24-Hr Refund Policy)</a>
         </div>
     </footer>
 
@@ -1162,6 +1329,16 @@
 
             if (mobileMenu) mobileMenu.style.display = 'none';
             window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function scrollToPortfolio() {
+            switchView('home');
+            setTimeout(() => {
+                const section = document.getElementById('our-work-section');
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
         }
 
         function toggleTheme() {
@@ -1271,7 +1448,7 @@
 
                 window.open('https://razorpay.me/@tekkalidigitalandwebsolutions', '_blank');
 
-                const adminMsg = `*Locked Payment Verification Report*%0A----------------------------------%0A*Package:* ${selectedPackageName}%0A*Client Name:* ${name}%0A*Shop/Business:* ${shop}%0A*Phone:* ${phone}%0A*Email:* ${email}%0A*Locked Amount:* ₹${amount}%0A*Razorpay Link Used:* https://razorpay.me/@tekkalidigitalandwebsolutions`;
+                const adminMsg = `*Locked Payment Verification Report*%0A----------------------------------%0A*Package:* ${selectedPackageName}%0A*Client Name:* ${name}%0A*Shop/Business:* ${shop}%0A*Phone:* ${phone}%0A*Email:* ${email}%0A*Locked Amount:* ₹${amount}%0A*Terms Accepted:* Yes (24-Hour Advance Refund Policy)%0A*Razorpay Link Used:* https://razorpay.me/@tekkalidigitalandwebsolutions`;
                 const adminWhatsAppUrl = `https://wa.me/919493583804?text=${adminMsg}`;
 
                 setTimeout(() => {
