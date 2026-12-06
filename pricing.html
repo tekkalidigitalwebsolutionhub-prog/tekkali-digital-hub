@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Packages & FAQ | Tekkali Digital Web Solutions Hub</title>
+    <meta name="description" content="Transparent website development packages, Razorpay secure checkout, and frequently asked questions.">
+    <link rel="icon" type="image/jpeg" href="Logo Tekkali digital web solutions hub.jpg">
+    <meta name="google-site-verification" content="dRetG1PB_kxUCrcvS12b3MwLcEEAsa8Ldv3B7YfU-HY" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Trust & Contact Strip -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div>Udyam MSME &amp; AP Labour Registered Digital Agency • Tekkali, Andhra Pradesh</div>
+            <div class="top-bar-links">
+                <a href="tel:+919493583804">📞 +91 9493583804</a>
+                <a href="mailto:tekkalidigitalwebsolutionhub@gmail.com">✉️ tekkalidigitalwebsolutionhub@gmail.com</a>
+                <a href="https://wa.me/919493583804" target="_blank">💬 WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <img src="Logo Tekkali digital web solutions hub.jpg" alt="Tekkali Digital Hub Logo" onerror="this.style.display='none'">
+                <div class="logo-text">Tekkali Digital Web <span>Solutions Hub</span></div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="services.html#web-dev">Web Development <small>Responsive business &amp; corporate portals</small></a>
+                        <a href="pos-billing.html">Smart Mobile POS &amp; Billing <small>Computerless WhatsApp billing for shops</small></a>
+                        <a href="services.html#ecommerce">E-Commerce Platforms <small>Online stores with payment gateways</small></a>
+                        <a href="service-areas.html">Local SEO &amp; Service Areas <small>Rank #1 across Srikakulam &amp; North AP</small></a>
+                    </div>
+                </li>
+                <li><a href="portfolio.html">Our Work</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="estimator.html">Cost Estimator</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Switch Light/Dark Mode">🌙</button></li>
+                <li><a href="contact.html" class="btn-primary">Get Proposal</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Our Services</a>
+            <a href="pos-billing.html">Smart Mobile POS Billing</a>
+            <a href="portfolio.html">Our Work (Live Portfolio)</a>
+            <a href="pricing.html">Pricing Packages</a>
+            <a href="estimator.html">Cost Estimator</a>
+            <a href="blog.html">Tech Insights &amp; Blog</a>
+            <a href="service-areas.html">Service Areas (Srikakulam)</a>
+            <a href="about.html">About Us</a>
+            <a href="careers.html">Careers</a>
+            <a href="terms.html">Terms &amp; Refund Policy</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact &amp; Get Proposal</a>
+            <a href="javascript:void(0)" onclick="toggleTheme()">🌓 Switch Light / Dark Mode</a>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="badge-pill">Transparent Pricing</div>
+        <h1>Website &amp; Software Packages</h1>
+        <p>Clear pricing with zero hidden charges, 1-year hosting support, and secure Razorpay payment protection.</p>
+    </section>
+
+    <div class="container">
+        <div class="grid-3">
+            <div class="pricing-card">
+                <div>
+                    <h3>Basic Starter Plan</h3>
+                    <div class="price-tag">₹13,000</div>
+                    <ul>
+                        <li>Single / Multi-page Business Website</li>
+                        <li>Responsive Mobile-Friendly Layout</li>
+                        <li>Basic SEO Setup &amp; Contact Form</li>
+                        <li>WhatsApp Chat &amp; Call Integration</li>
+                        <li>1 Year Hosting &amp; SSL Support</li>
+                    </ul>
+                </div>
+                <button class="btn-outline" style="width: 100%;" onclick="openCheckoutModal('Basic Starter Plan', 13000)">Proceed via Razorpay (₹13,000)</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <div>
+                    <span class="badge-pill">Most Popular</span>
+                    <h3>Standard Business Package</h3>
+                    <div class="price-tag">₹22,000</div>
+                    <ul>
+                        <li>Custom Multi-Page Web Application</li>
+                        <li>Interactive Galleries &amp; Video Embeds</li>
+                        <li>Google Business &amp; Local SEO Boost</li>
+                        <li>Speed Optimization &amp; Analytics</li>
+                        <li>1 Year Priority Support &amp; Maintenance</li>
+                    </ul>
+                </div>
+                <button class="btn-primary" style="width: 100%;" onclick="openCheckoutModal('Standard Business Package', 22000)">Proceed via Razorpay (₹22,000)</button>
+            </div>
+
+            <div class="pricing-card">
+                <div>
+                    <h3>Enterprise &amp; Custom Solution</h3>
+                    <div class="price-tag">₹35,000</div>
+                    <ul>
+                        <li>Full-Stack Custom Web App / POS System</li>
+                        <li>Cloud Database &amp; Admin Dashboard</li>
+                        <li>Payment Gateway / E-Commerce Setup</li>
+                        <li>Custom Domain &amp; SSL Configuration</li>
+                        <li>Dedicated Technical Support</li>
+                    </ul>
+                </div>
+                <button class="btn-outline" style="width: 100%;" onclick="openCheckoutModal('Enterprise Custom Solution', 35000)">Proceed via Razorpay (₹35,000)</button>
+            </div>
+        </div>
+
+        <p style="text-align: center; color: var(--text-muted); font-size: 0.86rem; margin-top: 1.5rem;">
+            * Important: Advance payment is refundable <strong>only within 24 hours</strong> of project confirmation.
+            <a href="terms.html" style="color: var(--primary); text-decoration: underline;">Read Full Terms &amp; Conditions</a>
+        </p>
+
+        <!-- FAQ Section -->
+        <div style="max-width: 860px; margin: 4rem auto 0 auto;">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know before starting your project with us.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">How long does it take to build a website? <span>+</span></div>
+                <div class="faq-answer">Standard business websites and portfolios are delivered within 7 to 10 business days. Custom e-commerce stores and POS billing systems take 15 to 25 business days.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">What is your advance payment and 24-hour refund policy? <span>+</span></div>
+                <div class="faq-answer">Once a project is confirmed by the client and advance payment is made, a <strong>100% refund of the advance amount is available only within 24 hours</strong> of project confirmation. After 24 hours, design, domain booking, and development resources are allocated, making the advance non-refundable.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">Do I get full ownership of my website and domain? <span>+</span></div>
+                <div class="faq-answer">Yes, 100%. Upon final settlement, all domain credentials, source code, and admin access belong completely to your business.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">Do you provide domain and hosting setup? <span>+</span></div>
+                <div class="faq-answer">Yes, all packages include 1 year of high-speed hosting setup, SSL certificate configuration, and custom domain linking (.in or .com).</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Razorpay Checkout Modal -->
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('checkoutModal')">&times;</span>
+            <h2 id="modalPackageTitle" style="font-size: 1.3rem; margin-bottom: 0.8rem;">Secure Locked Payment</h2>
+
+            <div style="background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.3); padding: 0.7rem; border-radius: 6px; font-size: 0.83rem; color: var(--primary); margin-bottom: 0.8rem; text-align: center;">
+                Official Razorpay Portal: <a href="https://razorpay.me/@tekkalidigitalandwebsolutions" target="_blank" style="text-decoration: underline;">razorpay.me/@tekkalidigitalandwebsolutions</a>
+            </div>
+
+            <div style="background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.4); padding: 0.7rem; border-radius: 6px; font-size: 0.8rem; color: var(--warning); margin-bottom: 1rem; text-align: center;">
+                <strong>Refund Policy:</strong> Advance payment is refundable <strong>only within 24 hours</strong> of project confirmation. Non-refundable after 24 hours.
+            </div>
+
+            <form id="razorpayPayForm">
+                <div class="form-group">
+                    <label for="payName">Full Name *</label>
+                    <input type="text" id="payName" required placeholder="e.g., Ramesh Kumar">
+                </div>
+                <div class="form-group">
+                    <label for="payEmail">Email Address *</label>
+                    <input type="email" id="payEmail" required placeholder="e.g., ramesh@gmail.com">
+                </div>
+                <div class="form-group">
+                    <label for="payPhone">Mobile Number *</label>
+                    <input type="tel" id="payPhone" required placeholder="e.g., 9876543210">
+                </div>
+                <div class="form-group">
+                    <label for="payShop">Shop / Business Name *</label>
+                    <input type="text" id="payShop" required placeholder="e.g., Sri Sai Electronics">
+                </div>
+                <div class="form-group">
+                    <label for="payAmount">Locked Final Amount (₹)</label>
+                    <input type="number" id="payAmount" readonly>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; padding: 0.85rem;">AGREE &amp; PROCEED VIA RAZORPAY</button>
+            </form>
+        </div>
+    </div>
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-dock">
+        <a href="https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20would%20like%20to%20inquire%20about%20your%20services." class="dock-btn" target="_blank" title="Chat on WhatsApp">
+            💬
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Tekkali Digital Web Solutions Hub</h3>
+                <p style="font-size: 0.88rem; margin-bottom: 1rem;">
+                    A registered full-service software &amp; web engineering agency based in Tekkali, Srikakulam District, AP — building fast websites, mobile POS billing systems, and local digital solutions.
+                </p>
+                <div style="font-size: 0.8rem; color: var(--success); font-weight: 600;">
+                    ✓ Udyam MSME Registered &nbsp;|&nbsp; ✓ AP Shops &amp; Establishments Certified
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Founder</a></li>
+                    <li><a href="portfolio.html">Our Work</a></li>
+                    <li><a href="blog.html">Insights &amp; Guides</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Solutions</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html#web-dev">Custom Web Development</a></li>
+                    <li><a href="pos-billing.html">Smart Mobile POS Billing</a></li>
+                    <li><a href="services.html#ecommerce">E-Commerce Stores</a></li>
+                    <li><a href="pricing.html">Pricing Packages</a></li>
+                    <li><a href="estimator.html">Project Cost Estimator</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Legal &amp; Contact</h3>
+                <ul class="footer-links">
+                    <li>📍 Main Road, Tekkali, Srikakulam Dist., AP 532201</li>
+                    <li>📞 <a href="tel:+919493583804">+91 9493583804</a></li>
+                    <li>✉️ <a href="mailto:tekkalidigitalwebsolutionhub@gmail.com">tekkalidigitalwebsolutionhub@gmail.com</a></li>
+                    <li><a href="terms.html">Terms &amp; 24-Hr Refund Policy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="service-areas-bar">
+            <strong><a href="service-areas.html" style="color: var(--primary); text-decoration: underline;">Service Areas Across Srikakulam &amp; North Andhra:</a></strong>
+            Tekkali • Palasa • Kasibugga • Kotabommali • Narasannapeta • Srikakulam • Sompeta • Ichchapuram • Pathapatnam • Amadalavalasa • Visakhapatnam
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2026 Tekkali Digital &amp; Web Solutions Hub. All Rights Reserved. |
+            <a href="terms.html" style="color: var(--primary); text-decoration: underline;">Terms &amp; Conditions</a> |
+            <a href="privacy.html" style="color: var(--primary); text-decoration: underline;">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
