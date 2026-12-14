@@ -340,7 +340,6 @@ a {
     100% { transform: translateX(-50%); }
 }
 
-/* Split Executive Hero */
 .tdh-hero {
     background:
         radial-gradient(circle at 82% 22%, rgba(59, 130, 246, 0.22), transparent 44%),
@@ -603,6 +602,129 @@ a {
     font-weight: 700;
 }
 
+/* Upgraded Enterprise Engineering Stack Architecture */
+.tdh-arch-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.6rem;
+}
+
+.tdh-arch-layer {
+    background: var(--panel-glass);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.75rem;
+    box-shadow: var(--elevation);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.tdh-arch-layer:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.tdh-arch-top {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 0.7rem;
+}
+
+.tdh-arch-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--accent-tint);
+    border: 1px solid rgba(59, 130, 246, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tdh-arch-icon.is-emerald {
+    background: var(--emerald-tint);
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+.tdh-arch-meta small {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.65px;
+    color: var(--accent);
+}
+
+.tdh-arch-meta h3 {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--ink);
+}
+
+.tdh-arch-summary {
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    margin-bottom: 1.15rem;
+}
+
+.tdh-spec-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+}
+
+.tdh-spec-item {
+    background: var(--canvas);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 0.58rem 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+}
+
+.tdh-spec-item strong {
+    font-size: 0.83rem;
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.tdh-spec-item span {
+    font-size: 0.71rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+    text-align: right;
+}
+
+.tdh-arch-footer {
+    margin-top: 1.5rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.15rem 1.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.tdh-arch-badge {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.tdh-arch-badge i {
+    font-style: normal;
+    color: var(--emerald);
+}
+
 .tdh-stack-card {
     background: var(--panel-glass);
     border: 1px solid var(--line);
@@ -691,7 +813,6 @@ a {
     font-weight: 700;
 }
 
-/* 30-Second Package Matcher Quiz */
 .tdh-quiz-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -733,7 +854,6 @@ a {
     max-width: 580px;
 }
 
-/* Core Web Vitals & Speed Comparison Widget */
 .tdh-vitals-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -789,41 +909,6 @@ a {
     background: var(--rose);
 }
 
-/* Client Endorsements */
-.tdh-quote-card {
-    background: var(--panel-glass);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 1.65rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.tdh-quote-card p {
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    margin-bottom: 1.2rem;
-}
-
-.tdh-quote-author {
-    border-top: 1px solid var(--line);
-    padding-top: 0.85rem;
-}
-
-.tdh-quote-author strong {
-    display: block;
-    font-size: 0.92rem;
-    color: var(--ink);
-}
-
-.tdh-quote-author span {
-    font-size: 0.78rem;
-    color: var(--emerald);
-    font-weight: 600;
-}
-
-/* Forms */
 .tdh-form-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -861,7 +946,6 @@ a {
     width: 100%;
 }
 
-/* FAQ Accordion */
 .tdh-faq-box {
     background: var(--panel-glass);
     border: 1px solid var(--line);
@@ -892,7 +976,6 @@ a {
     display: block;
 }
 
-/* Policy & Notice Blocks */
 .tdh-notice-box {
     background: rgba(245, 158, 11, 0.12);
     border-left: 4px solid var(--amber);
@@ -928,7 +1011,6 @@ a {
     margin-bottom: 0.4rem;
 }
 
-/* Modal */
 .tdh-modal {
     display: none;
     position: fixed;
@@ -959,7 +1041,6 @@ a {
     cursor: pointer;
 }
 
-/* Floating WhatsApp (Desktop) */
 .tdh-wa-float {
     position: fixed;
     bottom: 24px;
@@ -982,7 +1063,6 @@ a {
     transform: scale(1.08);
 }
 
-/* Sticky Mobile Bottom Action Bar */
 .tdh-mobile-dock {
     display: none;
     position: fixed;
@@ -1021,7 +1101,6 @@ a {
     color: var(--accent);
 }
 
-/* Footer */
 .tdh-footer {
     background: var(--panel);
     color: var(--ink-soft);
@@ -1079,6 +1158,7 @@ a {
     .tdh-nav { display: none; }
     .tdh-burger { display: flex; }
     .tdh-hero-inner { grid-template-columns: 1fr; }
+    .tdh-arch-grid { grid-template-columns: 1fr; }
     .tdh-footer-grid { grid-template-columns: 1fr 1fr; }
     .tdh-quiz-grid { grid-template-columns: 1fr; }
 }
@@ -1087,6 +1167,7 @@ a {
     body { padding-bottom: 54px; }
     .tdh-hero { padding: 3.6rem 1rem 4.2rem; }
     .tdh-hero h1 { font-size: 1.92rem; }
+    .tdh-spec-list { grid-template-columns: 1fr; }
     .tdh-form-row { grid-template-columns: 1fr; }
     .tdh-field.is-full { grid-column: span 1; }
     .tdh-vitals-grid { grid-template-columns: 1fr; }
