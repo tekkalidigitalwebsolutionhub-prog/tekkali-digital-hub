@@ -14,27 +14,34 @@
             '<rect width="800" height="420" fill="url(#g)"/>' +
             '<circle cx="700" cy="80" r="140" fill="rgba(255,255,255,0.07)"/>' +
             '<circle cx="110" cy="360" r="110" fill="rgba(255,255,255,0.06)"/>' +
-            '<rect x="48" y="48" width="195" height="32" rx="16" fill="rgba(255,255,255,0.16)"/>' +
-            '<text x="145" y="69" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">TEKKALI DIGITAL HUB</text>' +
-            '<text x="48" y="235" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800" fill="#ffffff">' + title + '</text>' +
-            '<text x="48" y="278" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="500" fill="rgba(255,255,255,0.86)">' + subtitle + '</text>' +
+            '<rect x="48" y="48" width="215" height="32" rx="16" fill="rgba(255,255,255,0.16)"/>' +
+            '<text x="155" y="69" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">TEKKALI DIGITAL HUB</text>' +
+            '<text x="48" y="235" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="34" font-weight="800" fill="#ffffff">' + title + '</text>' +
+            '<text x="48" y="278" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="18" font-weight="500" fill="rgba(255,255,255,0.86)">' + subtitle + '</text>' +
             '</svg>';
         return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
     }
 
     function applyFallbackArt(imgEl) {
         if (!imgEl || imgEl.dataset.artApplied === '1') return;
+        if (imgEl.closest('.tdh-brand') || imgEl.closest('.tdh-portrait-frame')) return;
         imgEl.dataset.artApplied = '1';
         var label = (imgEl.getAttribute('alt') || 'Digital Engineering Solution').slice(0, 34);
         var palettes = [
-            ['#1e3a8a', '#0f172a'],
-            ['#065f46', '#0f172a'],
+            ['#1e3a8a', '#070b14'],
+            ['#065f46', '#070b14'],
             ['#1d4ed8', '#1e1b4b'],
-            ['#0f766e', '#111827']
+            ['#0f766e', '#090d16']
         ];
         var pick = palettes[label.length % palettes.length];
         imgEl.src = buildGraphicDataUri(label, 'Custom Web & Enterprise Software Architecture', pick[0], pick[1]);
     }
+
+    document.addEventListener('error', function (ev) {
+        if (ev.target && ev.target.tagName === 'IMG') {
+            applyFallbackArt(ev.target);
+        }
+    }, true);
 
     function syncThemeIcon(mode) {
         var btn = document.getElementById('themeToggleBtn');
@@ -219,10 +226,6 @@
         injectMobileDock();
 
         document.querySelectorAll('img').forEach(function (img) {
-            if (img.closest('.tdh-brand') || img.closest('.tdh-portrait-frame')) return;
-            img.addEventListener('error', function () {
-                applyFallbackArt(img);
-            });
             if (img.complete && img.naturalWidth === 0) {
                 applyFallbackArt(img);
             }
