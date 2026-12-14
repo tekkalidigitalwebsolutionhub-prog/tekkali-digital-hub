@@ -7,7 +7,7 @@
     <meta name="description" content="Computerless mobile POS and billing software for pharmacies and retail stores with batch expiry tracking and WhatsApp digital receipts.">
     <link rel="icon" type="image/jpeg" href="Logo Tekkali digital web solutions hub.jpg">
     <meta name="google-site-verification" content="dRetG1PB_kxUCrcvS12b3MwLcEEAsa8Ldv3B7YfU-HY">
-    <link href="[https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap)" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
             <div class="tdh-strip-contacts">
                 <a href="tel:+919493583804">📞 +91 9493583804</a>
                 <a href="mailto:tekkalidigitalwebsolutionhub@gmail.com">✉️ tekkalidigitalwebsolutionhub@gmail.com</a>
-                <a href="[https://wa.me/919493583804](https://wa.me/919493583804)" target="_blank" rel="noopener">💬 WhatsApp</a>
+                <a href="https://wa.me/919493583804" target="_blank" rel="noopener">💬 WhatsApp</a>
             </div>
         </div>
     </div>
@@ -173,16 +173,38 @@
             function syncTable() {
                 var body = document.getElementById('posBillBody');
                 var sum = 0;
-                body.innerHTML = '';
+                while (body.firstChild) {
+                    body.removeChild(body.firstChild);
+                }
                 ledger.forEach(function (row) {
                     var lineTotal = row.qty * row.price;
                     sum += lineTotal;
-                    body.innerHTML += '<tr style="border-bottom: 1px solid var(--line);">' +
-                        '<td style="padding: 0.5rem;">' + row.name + '</td>' +
-                        '<td style="padding: 0.5rem;">' + row.qty + '</td>' +
-                        '<td style="padding: 0.5rem;">₹' + row.price + '</td>' +
-                        '<td style="padding: 0.5rem; text-align: right;">₹' + lineTotal + '</td>' +
-                        '</tr>';
+
+                    var tr = document.createElement('tr');
+                    tr.style.borderBottom = '1px solid var(--line)';
+
+                    var tdName = document.createElement('td');
+                    tdName.style.padding = '0.5rem';
+                    tdName.textContent = row.name;
+
+                    var tdQty = document.createElement('td');
+                    tdQty.style.padding = '0.5rem';
+                    tdQty.textContent = String(row.qty);
+
+                    var tdRate = document.createElement('td');
+                    tdRate.style.padding = '0.5rem';
+                    tdRate.textContent = '₹' + row.price;
+
+                    var tdSub = document.createElement('td');
+                    tdSub.style.padding = '0.5rem';
+                    tdSub.style.textAlign = 'right';
+                    tdSub.textContent = '₹' + lineTotal;
+
+                    tr.appendChild(tdName);
+                    tr.appendChild(tdQty);
+                    tr.appendChild(tdRate);
+                    tr.appendChild(tdSub);
+                    body.appendChild(tr);
                 });
                 document.getElementById('posGrandTotal').textContent = '₹' + sum.toLocaleString('en-IN');
             }
@@ -208,7 +230,7 @@
         })();
     </script>
 
-    <a href="[https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20want%20to%20know%20more%20about%20the%20Smart%20Mobile%20POS%20Billing%20System](https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20want%20to%20know%20more%20about%20the%20Smart%20Mobile%20POS%20Billing%20System)." class="tdh-wa-float" target="_blank" rel="noopener" title="Chat on WhatsApp">💬</a>
+    <a href="https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20want%20to%20know%20more%20about%20the%20Smart%20Mobile%20POS%20Billing%20System." class="tdh-wa-float" target="_blank" rel="noopener" title="Chat on WhatsApp">💬</a>
 
     <footer class="tdh-footer">
         <div class="tdh-footer-grid">
