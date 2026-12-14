@@ -5,6 +5,14 @@
     var WA_NUMBER = '919493583804';
     var RAZORPAY_URL = 'https://razorpay.me/@tekkalidigitalandwebsolutions';
 
+    if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+        var rawPath = window.location.pathname;
+        var cleanPath = rawPath.replace(/\/index\.html$/i, '/').replace(/\.html$/i, '');
+        if (cleanPath !== rawPath && window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
+        }
+    }
+
     function buildGraphicDataUri(title, subtitle, c1, c2) {
         var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">' +
             '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
@@ -231,9 +239,11 @@
             }
         });
 
-        var file = window.location.pathname.split('/').pop() || 'index.html';
+        var currentSlug = (window.location.pathname.split('/').pop() || 'index').replace(/\.html$/i, '').toLowerCase();
         document.querySelectorAll('.tdh-nav a, .tdh-drawer a').forEach(function (anchor) {
-            if (anchor.getAttribute('href') === file) {
+            var linkHref = (anchor.getAttribute('href') || '').split('#')[0];
+            var linkSlug = linkHref.replace(/\.html$/i, '').toLowerCase();
+            if (linkSlug && linkSlug === currentSlug) {
                 anchor.classList.add('is-current');
             }
         });
