@@ -1233,3 +1233,16 @@ a {
   *,*::before,*::after {scroll-behavior:auto!important;animation:none!important;transition:none!important;}
   .tdh-ticker {overflow:auto;}
 }
+/* Accessibility Contrast Fix */
+
+:root[data-theme="dark"] 
+.tdh-media-body .tdh-tier-tag:not([style]) {
+    color: #bfdbfe;
+    background: #1e3a5f;
+}
+
+:root[data-theme="light"] 
+.tdh-media-body .tdh-tier-tag:not([style]) {
+    color: #1e3a8a;
+    background: #dbeafe;
+}
