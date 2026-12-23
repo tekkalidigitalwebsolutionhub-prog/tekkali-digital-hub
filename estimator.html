@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Project Cost Estimator | Tekkali Digital Web Solutions Hub</title>
+    <meta name="description" content="Calculate your instant website or custom software development cost across all 11 tiers from ₹12,500+ to ₹80,00,000+.">
+    <link rel="icon" type="image/webp" href="logo.webp">
+    <meta name="google-site-verification" content="dRetG1PB_kxUCrcvS12b3MwLcEEAsa8Ldv3B7YfU-HY">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="canonical" href="https://www.tekkalidigitalhub.in/estimator.html">
+    <meta property="og:url" content="https://www.tekkalidigitalhub.in/estimator.html">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="tdh-strip">
+        <div class="tdh-strip-inner">
+            <div>Enterprise Software &amp; Web Engineering Studio • Tekkali, Andhra Pradesh</div>
+            <div class="tdh-strip-contacts">
+                <a href="tel:+919493583804">📞 +91 9493583804</a>
+                <a href="mailto:tekkalidigitalwebsolutionhub@gmail.com">✉️ tekkalidigitalwebsolutionhub@gmail.com</a>
+                <a href="https://wa.me/919493583804" target="_blank" rel="noopener">💬 WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="tdh-header">
+        <div class="tdh-nav-wrap">
+            <a href="index.html" class="tdh-brand">
+                <img width="40" height="40" src="logo.webp" alt="">
+                <div class="tdh-brand-name">Tekkali Digital Web <span>Solutions Hub</span></div>
+            </a>
+
+            <ul class="tdh-nav" aria-label="Main navigation">
+                <li><a href="index.html">Home</a></li>
+                <li class="tdh-has-sub">
+                    <a href="services.html">Services ▾</a>
+                    <div class="tdh-sub-menu">
+                        <a href="services.html#web-dev">Business &amp; Studio Websites<small>Fast mobile-ready portals starting ₹12,500+</small></a>
+                        <a href="services.html#corporate">Corporate Web Architecture<small>Scalable multi-department platforms (₹2.50L)</small></a>
+                        <a href="pos-billing.html">Enterprise ERP &amp; Mobile POS<small>Full-fledged billing &amp; cloud suites (₹3.25L+)</small></a>
+                        <a href="service-areas.html">Local SEO &amp; Service Areas<small>Improve visibility across Srikakulam &amp; North Andhra</small></a>
+                    </div>
+                </li>
+                <li><a href="portfolio.html">Our Work</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="estimator.html">Cost Estimator</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="tdh-theme-btn" id="themeToggleBtn" data-action="theme" title="Switch Light or Dark Mode">🌙</button></li>
+                <li><a href="contact.html" class="btn-solid">Get Proposal</a></li>
+            </ul>
+
+            <button class="tdh-burger" id="menuToggle" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <nav class="tdh-drawer" id="mobileMenu" aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Our Services</a>
+            <a href="pos-billing.html">Smart Mobile POS &amp; ERP</a>
+            <a href="portfolio.html">Our Work (Live Portfolio)</a>
+            <a href="products.html">Products</a>
+            <a href="pricing.html">Pricing Packages</a>
+            <a href="estimator.html">Cost Estimator</a>
+            <a href="blog.html">Tech Insights &amp; Blog</a>
+            <a href="service-areas.html">Service Areas (Srikakulam)</a>
+            <a href="about.html">About Us</a>
+            <a href="careers.html">Careers</a>
+            <a href="terms.html">Terms &amp; Refund Policy</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="contact.html">Contact &amp; Get Proposal</a>
+            <button class="tdh-drawer-theme" type="button" data-action="theme">🌓 Switch Light / Dark Mode</button>
+        </nav>
+    </header>
+<main id="main-content">
+
+    <section class="tdh-masthead">
+        <div class="tdh-kicker" style="color: var(--accent);">Instant Quote Calculator</div>
+        <h1>Interactive Project Cost Estimator</h1>
+        <p>Select a base package from ₹12,500+ to ₹80,00,000+ and add optional modules to check your estimate.</p>
+    </section>
+
+    <div class="tdh-shell">
+        <div class="tdh-panel" style="max-width: 880px; margin: 0 auto; padding: 2.3rem;">
+            <div class="tdh-form-row">
+                <div class="tdh-field">
+                    <label for="estType">Base Package Tier</label>
+                    <select id="estType" data-action="estimate">
+                        <option value="12500">Photo Studio &amp; Local Starter (₹12,500)</option>
+                        <option value="25000">4–5 Page Local Business Website (₹25,000)</option>
+                        <option value="35000">Multi-Page Growth Website (₹35,000)</option>
+                        <option value="45000">Dynamic Business &amp; Booking Site (₹45,000)</option>
+                        <option value="99000">Website + Smart Mobile POS Suite (₹99,000)</option>
+                        <option value="150000">Dynamic E-Commerce &amp; Catalog Portal (₹1,50,000)</option>
+                        <option value="250000">Normal Standard Corporate Portal (₹2,50,000)</option>
+                        <option value="325000">Full-Fledged Custom Web &amp; ERP (₹3,25,000)</option>
+                        <option value="1800000">Multi-Vendor &amp; SaaS Platform (₹18,00,000)</option>
+                        <option value="5000000">Mega Institutional ERP + Mobile Apps (₹50,00,000)</option>
+                        <option value="8000000">Flagship National / Multi-State Ecosystem (₹80,00,000)</option>
+                    </select>
+                </div>
+
+                <div class="tdh-field">
+                    <label for="estPages">Extra Pages / Modules</label>
+                    <select id="estPages" data-action="estimate">
+                        <option value="0">Standard Package Scope (Included)</option>
+                        <option value="4500">Extra Photo/Video Gallery Pages (+₹4,500)</option>
+                        <option value="15000">Custom Admin Dashboard / Member Tracker (+₹15,000)</option>
+                    </select>
+                </div>
+
+                <div class="tdh-field">
+                    <label for="estAddons">SEO &amp; Payment Integrations</label>
+                    <select id="estAddons" data-action="estimate">
+                        <option value="0">WhatsApp Booking, Maps &amp; SSL (Included)</option>
+                        <option value="3500">Google Business &amp; Srikakulam Local SEO (+₹3,500)</option>
+                        <option value="12000">Razorpay / UPI Payment Gateway Setup (+₹12,000)</option>
+                    </select>
+                </div>
+
+                <div class="tdh-field">
+                    <label for="estSupport">Hosting &amp; Technical Care</label>
+                    <select id="estSupport" data-action="estimate">
+                        <option value="0">1-Year Hosting &amp; SSL Support (Included)</option>
+                        <option value="5000">Priority 24/7 Dedicated Technical Care (+₹5,000)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div style="background: var(--canvas); border: 1px solid var(--line); border-radius: 10px; padding: 2rem; text-align: center; margin-top: 1.4rem;">
+                <p style="color: var(--ink-soft); text-transform: uppercase; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em;">Estimated Total Investment</p>
+                <div id="estTotalDisplay" style="color: var(--emerald); font-size: 2.55rem; font-weight: 800; margin: 0.35rem 0;">₹12,500</div>
+                <p id="estTimeline" style="color: var(--ink-soft); font-size: 0.9rem; margin-bottom: 1.4rem;">Estimated Delivery: 7–10 Business Days</p>
+                <button type="button" data-action="estimate-proposal" class="btn-solid" style="padding: 0.85rem 2rem; font-size: 0.95rem;">Continue with this estimate &rarr;</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <a href="https://wa.me/919493583804?text=Hello%20Tekkali%20Digital%20Web%20Solutions%20Hub,%20I%20used%20your%20cost%20estimator%20and%20want%20to%20discuss%20my%20project." class="tdh-wa-float" target="_blank" rel="noopener" title="Chat on WhatsApp">💬</a>
+
+    <footer class="tdh-footer">
+        <div class="tdh-footer-grid">
+            <div>
+                <h3>Tekkali Digital Web Solutions Hub</h3>
+                <p style="font-size: 0.88rem; margin-bottom: 0.95rem;">
+                    A full-service software &amp; web engineering studio based in Tekkali, Srikakulam District, AP — delivering enterprise platforms, mobile POS systems, and high-converting business websites.
+                </p>
+                <div style="font-size: 0.8rem; color: var(--emerald); font-weight: 600;">
+                    ✓ Custom Full-Stack Engineering &nbsp;|&nbsp; ✓ Ownership as agreed in project scope
+                </div>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Founder</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="portfolio.html">Our Work</a></li>
+                    <li><a href="blog.html">Insights &amp; Guides</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Solutions</h3>
+                <ul>
+                    <li><a href="pricing.html">Starter Sites (₹12,500+ – ₹45k)</a></li>
+                    <li><a href="pricing.html">Business &amp; POS (₹99k – ₹3.25L+)</a></li>
+                    <li><a href="pricing.html">Enterprise Builds (₹18L – ₹80L+)</a></li>
+                    <li><a href="pos-billing.html">Smart Mobile POS Demo</a></li>
+                    <li><a href="estimator.html">Project Cost Estimator</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Legal &amp; Contact</h3>
+                <ul>
+                    <li>📍 Main Road, Tekkali, Srikakulam Dist., AP 532201</li>
+                    <li>📞 <a href="tel:+919493583804">+91 9493583804</a></li>
+                    <li>✉️ <a href="mailto:tekkalidigitalwebsolutionhub@gmail.com">tekkalidigitalwebsolutionhub@gmail.com</a></li>
+                    <li><a href="terms.html">Terms &amp; 24-Hr Refund Policy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="tdh-areas-strip">
+            <strong><a href="service-areas.html" style="color: var(--accent); text-decoration: underline;">Service Areas Across Srikakulam &amp; North Andhra:</a></strong>
+            Tekkali • Palasa • Kasibugga • Kotabommali • Narasannapeta • Srikakulam • Sompeta • Ichchapuram • Pathapatnam • Amadalavalasa • Visakhapatnam
+        </div>
+        <div class="tdh-copyright">
+            &copy; 2026 Tekkali Digital &amp; Web Solutions Hub. All Rights Reserved. |
+            <a href="terms.html" style="color: var(--accent); text-decoration: underline;">Terms &amp; Conditions</a> |
+            <a href="privacy.html" style="color: var(--accent); text-decoration: underline;">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
