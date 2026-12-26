@@ -1481,3 +1481,68 @@ a {
     }
 }
 
+
+/* TDH Premium Corporate Header */
+
+.tdh-header {
+    background: #080f1e;
+    border-bottom: 2px solid #2563eb;
+}
+
+.tdh-brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border: none;
+    border-radius: 6px;
+}
+
+.tdh-brand-name {
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.tdh-ticker {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+
+    .tdh-strip {
+        display: none !important;
+    }
+
+    .tdh-nav-wrap {
+        padding: 10px 14px;
+        gap: 10px;
+    }
+
+    .tdh-brand {
+        gap: 10px;
+        min-width: 0;
+    }
+
+    .tdh-brand img {
+        width: 54px;
+        height: 54px;
+        flex-shrink: 0;
+    }
+
+    .tdh-brand-name {
+        font-size: 14px;
+        line-height: 1.4;
+        white-space: normal;
+    }
+
+    .tdh-burger {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+    }
+
+    .tdh-hero {
+        padding-top: 28px;
+    }
+
+}
+
