@@ -329,3 +329,96 @@
         });
     });
 })();
+
+/* TDH Corporate Mobile Navigation */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    var burger = document.getElementById('menuToggle');
+    var drawer = document.getElementById('mobileMenu');
+
+    if (!burger || !drawer) return;
+
+    var backdrop = document.createElement('div');
+    backdrop.className = 'tdh-menu-backdrop';
+    backdrop.hidden = true;
+    document.body.appendChild(backdrop);
+
+    var heading = document.createElement('div');
+    heading.className = 'tdh-menu-heading';
+
+    var title = document.createElement('span');
+    title.textContent = 'TDH Navigation';
+
+    var closeBtn = document.createElement('button');
+    closeBtn.className = 'tdh-menu-close';
+    closeBtn.type = 'button';
+    closeBtn.textContent = '×';
+    closeBtn.setAttribute('aria-label', 'Close menu');
+
+    heading.appendChild(title);
+    heading.appendChild(closeBtn);
+    drawer.prepend(heading);
+
+    function syncMenu() {
+        var opened = drawer.style.display === 'flex'
+            && window.innerWidth <= 1200;
+
+        document.body.classList.toggle('tdh-menu-open', opened);
+        backdrop.hidden = !opened;
+        burger.setAttribute('aria-expanded', String(opened));
+    }
+
+    function closeMenu() {
+        drawer.style.display = 'none';
+        syncMenu();
+        burger.focus();
+    }
+
+    burger.addEventListener('click', function () {
+        syncMenu();
+
+        if (drawer.style.display === 'flex') {
+            closeBtn.focus();
+        }
+    });
+
+    closeBtn.addEventListener('click', closeMenu);
+    backdrop.addEventListener('click', closeMenu);
+
+    drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+            syncMenu();
+        }
+
+        if (event.key === 'Tab' &&
+            document.body.classList.contains('tdh-menu-open')) {
+
+            var items = drawer.querySelectorAll('a[href], button');
+            var first = items[0];
+            var last = items[items.length - 1];
+
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
+        }
+    });
+
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 1200) {
+            drawer.style.display = 'none';
+        }
+        syncMenu();
+    });
+
+    syncMenu();
+});
+

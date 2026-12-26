@@ -1250,3 +1250,200 @@ a {
     background: #047857;
     color: #ffffff;
 }
+
+/* TDH Corporate Mobile Upgrade */
+
+@media (max-width: 1200px) {
+
+    .tdh-header {
+        backdrop-filter: none;
+        background: var(--panel);
+    }
+
+    .tdh-nav-wrap {
+        padding: 10px 15px;
+        gap: 12px;
+    }
+
+    .tdh-brand {
+        flex: 1;
+        min-width: 0;
+        gap: 10px;
+    }
+
+    .tdh-brand img {
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+        border: none;
+        border-radius: 8px;
+    }
+
+    .tdh-brand-name {
+        font-size: 14px;
+        line-height: 1.35;
+        font-weight: 800;
+    }
+
+    .tdh-burger {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+    }
+
+    .tdh-drawer {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 82%;
+        max-width: 340px;
+        height: 100vh;
+        height: 100dvh;
+        max-height: none;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 16px;
+        padding-bottom: 32px;
+        gap: 3px;
+        background: var(--panel);
+        border-left: 1px solid var(--line);
+        box-shadow: -15px 0 50px rgba(0,0,0,.35);
+        z-index: 5000;
+    }
+
+    .tdh-drawer[style*="flex"] {
+        animation: tdhSlideIn .25s ease-out;
+    }
+
+    .tdh-drawer a,
+    .tdh-drawer-theme {
+        padding: 12px;
+        min-height: 44px;
+        font-size: 13px;
+        line-height: 1.5;
+        border-bottom: 1px solid var(--line);
+        border-radius: 6px;
+        flex-shrink: 0;
+    }
+
+    .tdh-drawer a.is-current {
+        background: var(--accent-tint);
+        color: var(--accent);
+    }
+
+    .tdh-menu-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 4px 16px;
+        color: var(--ink);
+        font-weight: 800;
+        flex-shrink: 0;
+    }
+
+    .tdh-menu-close {
+        width: 40px;
+        height: 40px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--canvas);
+        color: var(--ink);
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+    .tdh-menu-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,.65);
+        z-index: 999;
+    }
+
+    body.tdh-menu-open {
+        overflow: hidden;
+    }
+
+    body.tdh-menu-open .tdh-mobile-dock,
+    body.tdh-menu-open .tdh-wa-float {
+        display: none !important;
+    }
+}
+
+@keyframes tdhSlideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+@media (max-width: 768px) {
+
+    .tdh-strip {
+        padding: 5px 10px;
+    }
+
+    .tdh-strip-inner > div:first-child,
+    .tdh-strip-contacts a[href^="mailto:"] {
+        display: none;
+    }
+
+    .tdh-strip-contacts {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        font-size: 11px;
+    }
+
+    .tdh-ticker {
+        padding: 8px 0;
+    }
+
+    .tdh-ticker-node {
+        font-size: 11px;
+    }
+
+    .tdh-hero {
+        padding: 28px 16px 48px;
+    }
+
+    .tdh-hero h1 {
+        font-size: clamp(25px, 7vw, 32px);
+        line-height: 1.2;
+    }
+
+    .tdh-kicker {
+        font-size: 10px;
+        border-radius: 8px;
+        padding: 7px 10px;
+    }
+
+    .tdh-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    body {
+        padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    }
+
+    .tdh-mobile-dock {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .tdh-mobile-dock a {
+        min-height: 48px;
+        font-size: 12px;
+        padding: 10px 4px;
+    }
+}
+
+@media (min-width: 1201px) {
+    .tdh-menu-backdrop,
+    .tdh-menu-heading {
+        display: none !important;
+    }
+}
+
